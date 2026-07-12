@@ -29,7 +29,7 @@ export async function POST(req: NextRequest) {
     // const resend = new Resend(process.env.RESEND_API_KEY);
     // await resend.emails.send({
     //   from: "portfolio@your-domain.com",
-    //   to: "your.email@example.com",
+    //   to: "rohit.tripathisg@gmail.com",
     //   replyTo: email,
     //   subject: `[Portfolio] ${subject}`,
     //   text: `From: ${name} <${email}>\n\n${message}`,

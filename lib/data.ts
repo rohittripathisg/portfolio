@@ -8,15 +8,15 @@ export const siteConfig = {
   title: "Lead Technology Consultant",
   tagline: "Building scalable enterprise systems with Java & Cloud",
   description:
-    "Portfolio of a Lead Technology Consultant specializing in Java, Spring Boot, Microservices, and Cloud-native architecture.",
+    "Portfolio of a Lead Technology Consultant specializing in Java Distributed Systems, Spring Boot, Microservices, and Cloud-native architecture.",
   url: "https://rohittripathiportfolio.com", // TODO: replace with your real domain
-  email: "your.email@example.com", // TODO
+  email: "rohit.tripathisg@gmail.com", // TODO
   location: "Singapore",
-  resumeUrl: "/resume.pdf", // TODO: replace file in /public/resume.pdf
+  resumeUrl: "/Rohit.pdf", // TODO: replace file in /public/resume.pdf
   social: {
-    github: "https://github.com/your-username", // TODO
-    linkedin: "https://linkedin.com/in/your-username", // TODO
-    medium: "https://medium.com/@your-username", // TODO
+    github: "https://github.com/rohittripathisg", // TODO
+    linkedin: "www.linkedin.com/in/rohit-tripathisg", // TODO
+    medium: "https://medium.com/@rohit.tripathisg", // TODO
     twitter: "", // optional
   },
 };
