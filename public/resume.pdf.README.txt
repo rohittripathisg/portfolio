@@ -1,0 +1,5 @@
+Replace this with your actual resume, saved as "resume.pdf" in this same
+/public folder. The Navbar's "Resume" button links to /resume.pdf and will
+trigger a download once the real file is in place.
+
+Delete this .txt file after adding your resume.
